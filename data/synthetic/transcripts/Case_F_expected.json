@@ -1,0 +1,150 @@
+{
+  "institution": "Cedar Valley University",
+  "student_name": "Marcus T. Okoye",
+  "courses": [
+    {
+      "code": "BIO 101",
+      "title": "Principles of Biology I",
+      "credits": "4.00",
+      "grade": "B\u002B",
+      "term": "FA22",
+      "result": null
+    },
+    {
+      "code": "CHEM 110",
+      "title": "General Chemistry I",
+      "credits": "4.00",
+      "grade": "B",
+      "term": "FA22",
+      "result": null
+    },
+    {
+      "code": "MATH 120",
+      "title": "Calculus I",
+      "credits": "4.00",
+      "grade": "A-",
+      "term": "FA22",
+      "result": null
+    },
+    {
+      "code": "ENGL 100",
+      "title": "College Writing",
+      "credits": "3.00",
+      "grade": "A",
+      "term": "FA22",
+      "result": null
+    },
+    {
+      "code": "BIO 102",
+      "title": "Principles of Biology II",
+      "credits": "4.00",
+      "grade": "B",
+      "term": "SP23",
+      "result": null
+    },
+    {
+      "code": "CHEM 111",
+      "title": "General Chemistry II",
+      "credits": "4.00",
+      "grade": "C\u002B",
+      "term": "SP23",
+      "result": null
+    },
+    {
+      "code": "MATH 121",
+      "title": "Calculus II",
+      "credits": "4.00",
+      "grade": "B-",
+      "term": "SP23",
+      "result": null
+    },
+    {
+      "code": "PSYC 100",
+      "title": "Introduction to Psychology",
+      "credits": "3.00",
+      "grade": "A-",
+      "term": "SP23",
+      "result": null
+    },
+    {
+      "code": "BIO 210",
+      "title": "Genetics",
+      "credits": "4.00",
+      "grade": "B\u002B",
+      "term": "FA23",
+      "result": null
+    },
+    {
+      "code": "BIO 215",
+      "title": "Cell Biology",
+      "credits": "4.00",
+      "grade": "A-",
+      "term": "FA23",
+      "result": null
+    },
+    {
+      "code": "CHEM 210",
+      "title": "Organic Chemistry I",
+      "credits": "4.00",
+      "grade": "C",
+      "term": "FA23",
+      "result": null
+    },
+    {
+      "code": "STAT 200",
+      "title": "Statistics for the Sciences",
+      "credits": "3.00",
+      "grade": "B",
+      "term": "FA23",
+      "result": null
+    },
+    {
+      "code": "BIO 220",
+      "title": "Ecology",
+      "credits": "4.00",
+      "grade": "A",
+      "term": "SP24",
+      "result": null
+    },
+    {
+      "code": "BIO 230",
+      "title": "Microbiology",
+      "credits": "4.00",
+      "grade": "B\u002B",
+      "term": "SP24",
+      "result": null
+    },
+    {
+      "code": "CHEM 211",
+      "title": "Organic Chemistry II",
+      "credits": "4.00",
+      "grade": "C\u002B",
+      "term": "SP24",
+      "result": null
+    },
+    {
+      "code": "PHIL 210",
+      "title": "Bioethics",
+      "credits": "3.00",
+      "grade": "A",
+      "term": "SP24",
+      "result": null
+    },
+    {
+      "code": "MATH 101",
+      "title": "College Algebra",
+      "credits": "3.00",
+      "grade": "T",
+      "term": null,
+      "result": null
+    },
+    {
+      "code": "ENGL 101",
+      "title": "English Composition",
+      "credits": "3.00",
+      "grade": "T",
+      "term": null,
+      "result": null
+    }
+  ]
+}

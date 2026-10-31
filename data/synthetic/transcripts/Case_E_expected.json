@@ -1,0 +1,70 @@
+{
+  "institution": "Technische Hochschule Rheinfeld",
+  "student_name": "Lukas Brandt",
+  "courses": [
+    {
+      "code": "INF-101",
+      "title": "Introduction to Programming",
+      "credits": "6",
+      "grade": "1,7",
+      "term": "Wintersemester 2023/24",
+      "result": null
+    },
+    {
+      "code": "INF-102",
+      "title": "Linear Algebra",
+      "credits": "6",
+      "grade": "2,3",
+      "term": "Wintersemester 2023/24",
+      "result": null
+    },
+    {
+      "code": "INF-103",
+      "title": "Computer Architecture",
+      "credits": "5",
+      "grade": "2,0",
+      "term": "Wintersemester 2023/24",
+      "result": null
+    },
+    {
+      "code": "INF-201",
+      "title": "Data Structures and Algorithms",
+      "credits": "6",
+      "grade": "1,3",
+      "term": "Sommersemester 2024",
+      "result": null
+    },
+    {
+      "code": "INF-202",
+      "title": "Databases",
+      "credits": "5",
+      "grade": "2,7",
+      "term": "Sommersemester 2024",
+      "result": null
+    },
+    {
+      "code": "INF-203",
+      "title": "Statistics for Computer Scientists",
+      "credits": "5",
+      "grade": "3,0",
+      "term": "Sommersemester 2024",
+      "result": null
+    },
+    {
+      "code": "INF-301",
+      "title": "Operating Systems",
+      "credits": "6",
+      "grade": "2,0",
+      "term": "Wintersemester 2024/25",
+      "result": null
+    },
+    {
+      "code": "INF-302",
+      "title": "Software Engineering Project",
+      "credits": "9",
+      "grade": "1,0",
+      "term": "Wintersemester 2024/25",
+      "result": null
+    }
+  ]
+}

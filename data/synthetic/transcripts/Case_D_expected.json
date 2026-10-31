@@ -1,0 +1,78 @@
+{
+  "institution": "Thornbury University",
+  "student_name": "Amelia J. Whitcombe",
+  "courses": [
+    {
+      "code": "CS1010",
+      "title": "Programming Fundamentals",
+      "credits": "20",
+      "grade": "72",
+      "term": "2023/24",
+      "result": "Pass"
+    },
+    {
+      "code": "MA1020",
+      "title": "Discrete Mathematics",
+      "credits": "20",
+      "grade": "65",
+      "term": "2023/24",
+      "result": "Pass"
+    },
+    {
+      "code": "CS1030",
+      "title": "Computer Systems",
+      "credits": "20",
+      "grade": "58",
+      "term": "2023/24",
+      "result": "Pass"
+    },
+    {
+      "code": "PH1040",
+      "title": "Academic and Professional Skills",
+      "credits": "10",
+      "grade": "81",
+      "term": "2023/24",
+      "result": "Pass"
+    },
+    {
+      "code": "CS2010",
+      "title": "Algorithms and Data Structures",
+      "credits": "20",
+      "grade": "61",
+      "term": "2024/25",
+      "result": "Pass"
+    },
+    {
+      "code": "CS2020",
+      "title": "Database Systems",
+      "credits": "20",
+      "grade": "49",
+      "term": "2024/25",
+      "result": "Pass"
+    },
+    {
+      "code": "CS2030",
+      "title": "Software Engineering",
+      "credits": "20",
+      "grade": "70",
+      "term": "2024/25",
+      "result": "Pass"
+    },
+    {
+      "code": "CS2040",
+      "title": "Web Technologies",
+      "credits": "20",
+      "grade": "38",
+      "term": "2024/25",
+      "result": "Fail"
+    },
+    {
+      "code": "CS2040R",
+      "title": "Web Technologies (resit)",
+      "credits": "20",
+      "grade": "40",
+      "term": "2025/26",
+      "result": "Pass"
+    }
+  ]
+}

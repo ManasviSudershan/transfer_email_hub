@@ -1,0 +1,172 @@
+# CI/CD for BUCreditTransfer (Azure DevOps, repo branch: master).
+#   Build:  restore, build, run the unit tests, publish the worker as a zip.
+#   Deploy: create/update the Azure App Service from infra/main.bicep, set the secrets, deploy the zip, smoke-test the URL.
+# One-time setup (service connection, variable group, SQL firewall) is in docs/DEPLOY.md.
+# The pipeline never contains a secret: the four secrets come from the variable group "BUCreditTransfer-secrets".
+
+trigger:
+  branches:
+    include:
+      - master
+  paths:
+    exclude:
+      - 'docs/*'
+      - '*.md'
+
+pr:
+  branches:
+    include:
+      - master
+
+parameters:
+  - name: runMailLoop
+    displayName: 'Run the live mail loop in the cloud copy (turn on ONLY after the local worker is stopped: two workers must never read the same mailbox)'
+    type: boolean
+    default: true     # the cloud copy is the one worker. Set to false (and stop it) before running the worker on a developer machine.
+
+variables:
+  - group: BUCreditTransfer-secrets          # SqlConnectionString, MailAppPassword, OpenAiApiKey, DecisionHmacKey (all secret)
+  - name: azureServiceConnection
+    value: 'BUCreditTransfer-Azure'          # Azure Resource Manager service connection (see docs/DEPLOY.md)
+  - name: resourceGroup
+    value: 'rg-beyond-the-build'
+  - name: webAppName                         # becomes https://<name>.azurewebsites.net ; must be globally unique
+    value: 'bucredittransfer-hackathon'
+  - name: buildConfiguration
+    value: 'Release'
+
+pool:
+  vmImage: ubuntu-latest
+
+stages:
+  - stage: Build
+    displayName: Build and test
+    jobs:
+      - job: build
+        displayName: Build, test, publish
+        steps:
+          - task: UseDotNet@2
+            displayName: Install .NET 8 SDK
+            inputs:
+              packageType: sdk
+              version: 8.0.x
+
+          - script: dotnet restore src/TransferAgent.Worker/TransferAgent.Worker.csproj && dotnet restore tests/TransferAgent.Core.Tests/TransferAgent.Core.Tests.csproj
+            displayName: Restore
+
+          - script: dotnet build src/TransferAgent.Worker/TransferAgent.Worker.csproj -c $(buildConfiguration) --no-restore
+            displayName: Build the worker
+
+          # The unit tests need no database, mailbox or model. (The integration and live-model suites run on a developer machine, against Azure SQL.)
+          - script: dotnet test tests/TransferAgent.Core.Tests/TransferAgent.Core.Tests.csproj -c $(buildConfiguration) --logger trx --results-directory $(Agent.TempDirectory)/tests
+            displayName: Unit tests (Core)
+
+          - task: PublishTestResults@2
+            displayName: Publish test results
+            condition: succeededOrFailed()
+            inputs:
+              testResultsFormat: VSTest
+              testResultsFiles: '$(Agent.TempDirectory)/tests/*.trx'
+              failTaskOnFailedTests: true
+
+          # Only what runs on the Linux App Service: no symbols, no Windows files, no data (nothing synthetic or real is ever deployed).
+          - script: dotnet publish src/TransferAgent.Worker/TransferAgent.Worker.csproj -c $(buildConfiguration) -r linux-x64 --no-self-contained -p:DebugType=none -p:DebugSymbols=false -p:SatelliteResourceLanguages=en -o $(Build.ArtifactStagingDirectory)/app
+            displayName: Publish the worker
+
+          - task: ArchiveFiles@2
+            displayName: Zip the published app
+            inputs:
+              rootFolderOrFile: '$(Build.ArtifactStagingDirectory)/app'
+              includeRootFolder: false
+              archiveType: zip
+              archiveFile: '$(Build.ArtifactStagingDirectory)/BUCreditTransfer.zip'
+
+          - task: PublishPipelineArtifact@1
+            displayName: Publish artifact "drop"
+            inputs:
+              targetPath: '$(Build.ArtifactStagingDirectory)/BUCreditTransfer.zip'
+              artifact: drop
+
+          - task: PublishPipelineArtifact@1
+            displayName: Publish artifact "infra"
+            inputs:
+              targetPath: 'infra'
+              artifact: infra
+
+  - stage: Deploy
+    displayName: Deploy to Azure
+    dependsOn: Build
+    # only the master branch deploys; a pull request only builds and tests
+    condition: and(succeeded(), eq(variables['Build.SourceBranch'], 'refs/heads/master'), ne(variables['Build.Reason'], 'PullRequest'))
+    jobs:
+      - deployment: deploy
+        displayName: Deploy BUCreditTransfer
+        environment: BUCreditTransfer-prod
+        strategy:
+          runOnce:
+            deploy:
+              steps:
+                - download: current
+                  artifact: drop
+                - download: current
+                  artifact: infra
+
+                - task: AzureCLI@2
+                  displayName: Create or update the App Service (Bicep)
+                  inputs:
+                    azureSubscription: $(azureServiceConnection)
+                    scriptType: bash
+                    scriptLocation: inlineScript
+                    inlineScript: |
+                      set -euo pipefail
+                      az group show -n "$(resourceGroup)" >/dev/null
+                      az deployment group create \
+                        --resource-group "$(resourceGroup)" \
+                        --template-file "$(Pipeline.Workspace)/infra/main.bicep" \
+                        --parameters webAppName="$(webAppName)" runMailLoop=${{ lower(parameters.runMailLoop) }} \
+                        --query properties.outputs -o json
+
+                # The secrets go into the app's settings (encrypted at rest by App Service). They exist nowhere in the repo. They are passed as environment
+                # variables, not pasted into a command, so quotes or backslashes in a password cannot break anything.
+                - task: AzureCLI@2
+                  displayName: Set the app secrets
+                  env:
+                    SQL_CONNECTION: $(SqlConnectionString)
+                    MAIL_PASSWORD: $(MailAppPassword)
+                    OPENAI_KEY: $(OpenAiApiKey)
+                    HMAC_KEY: $(DecisionHmacKey)
+                  inputs:
+                    azureSubscription: $(azureServiceConnection)
+                    scriptType: bash
+                    scriptLocation: inlineScript
+                    inlineScript: |
+                      set -euo pipefail
+                      az webapp config appsettings set \
+                        --resource-group "$(resourceGroup)" --name "$(webAppName)" \
+                        --settings "Sql__ConnectionString=$SQL_CONNECTION" "Mail__AppPassword=$MAIL_PASSWORD" "AzureOpenAI__ApiKey=$OPENAI_KEY" "Decision__HmacKey=$HMAC_KEY" \
+                        --output none
+                      echo "Secrets set (values not shown)."
+
+                - task: AzureWebApp@1
+                  displayName: Deploy the package
+                  inputs:
+                    azureSubscription: $(azureServiceConnection)
+                    appType: webAppLinux
+                    appName: $(webAppName)
+                    package: '$(Pipeline.Workspace)/drop/BUCreditTransfer.zip'
+                    runtimeStack: 'DOTNETCORE|8.0'
+                    startUpCommand: 'dotnet TransferAgent.Worker.dll'
+
+                - bash: |
+                    set -u
+                    url="https://$(webAppName).azurewebsites.net"
+                    echo "Waiting for $url/BUCreditTransfer/health ..."
+                    for i in $(seq 1 24); do
+                      code=$(curl -s -o /tmp/health.json -w '%{http_code}' "$url/BUCreditTransfer/health" || true)
+                      echo "attempt $i: HTTP $code"
+                      if [ "$code" = "200" ]; then cat /tmp/health.json; echo; echo "##vso[task.setvariable variable=deployedUrl]$url/BUCreditTransfer"; echo "DEPLOYED: $url/BUCreditTransfer"; exit 0; fi
+                      sleep 10
+                    done
+                    echo "The app did not report healthy (database reachable?). Last response:"; cat /tmp/health.json || true
+                    exit 1
+                  displayName: Smoke test (the URL must answer 200)

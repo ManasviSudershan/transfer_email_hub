@@ -1,0 +1,65 @@
+[
+  {
+    "institution": "Lakeshore Community College",
+    "calendar": "semester",
+    "terms": [
+      {
+        "term": "Fall Semester 2025",
+        "courses": [
+          {
+            "code": "MATH 151",
+            "title": "Calculus I",
+            "credits": 4,
+            "grade": "A-"
+          },
+          {
+            "code": "ECON 201",
+            "title": "Principles of Microeconomics",
+            "credits": 4,
+            "grade": "B\u002B"
+          },
+          {
+            "code": "PSYC 101",
+            "title": "General Psychology",
+            "credits": 4,
+            "grade": "A"
+          }
+        ]
+      },
+      {
+        "term": "Spring Semester 2026",
+        "courses": [
+          {
+            "code": "CIS 210",
+            "title": "Data Structures",
+            "credits": 4,
+            "grade": "B"
+          },
+          {
+            "code": "BIOL 220",
+            "title": "Cell and Genetic Biology",
+            "credits": 4,
+            "grade": "B\u002B"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "institution": "Harbor College",
+    "calendar": "quarter",
+    "terms": [
+      {
+        "term": "Winter Quarter 2026",
+        "courses": [
+          {
+            "code": "CS 12",
+            "title": "Introduction to Programming",
+            "credits": 4,
+            "grade": "B\u002B"
+          }
+        ]
+      }
+    ]
+  }
+]

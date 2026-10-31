@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk.Worker">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <UserSecretsId>transfer-agent-worker</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- the small status page / health check (StatusWeb.cs) uses Kestrel -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Azure.Extensions.AspNetCore.Configuration.Secrets" Version="1.3.2" />
+    <PackageReference Include="Azure.Identity" Version="1.13.1" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" Version="8.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\TransferAgent.Agents\TransferAgent.Agents.csproj" />
+    <ProjectReference Include="..\TransferAgent.Core\TransferAgent.Core.csproj" />
+    <ProjectReference Include="..\TransferAgent.Data\TransferAgent.Data.csproj" />
+    <ProjectReference Include="..\TransferAgent.Mail\TransferAgent.Mail.csproj" />
+  </ItemGroup>
+
+</Project>

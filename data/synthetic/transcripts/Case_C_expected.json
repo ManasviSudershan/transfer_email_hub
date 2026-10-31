@@ -1,0 +1,87 @@
+{
+  "institution": "Northfield State University",
+  "calendar": "unknown",
+  "student_name": "Riley M. Parker",
+  "courses": [
+    {
+      "code": "CSCI 5110",
+      "title": "Network Systems",
+      "credits": 3,
+      "credits_earned": 3,
+      "grade": "B",
+      "term": "2024 Fall"
+    },
+    {
+      "code": "CSCI 5140",
+      "title": "Cloud Computing",
+      "credits": 3,
+      "credits_earned": 3,
+      "grade": "A-",
+      "term": "2024 Fall"
+    },
+    {
+      "code": "CSCI 7020",
+      "title": "Research Seminar",
+      "credits": 3,
+      "credits_earned": 3,
+      "grade": "A",
+      "term": "2024 Fall"
+    },
+    {
+      "code": "CSCI 5300",
+      "title": "Special Topics",
+      "credits": 3,
+      "credits_earned": 3,
+      "grade": "A",
+      "term": "2025 Spring"
+    },
+    {
+      "code": "CSCI 5210",
+      "title": "Software Security",
+      "credits": 3,
+      "credits_earned": 3,
+      "grade": "B\u002B",
+      "term": "2025 Spring"
+    },
+    {
+      "code": "CSCI 6310",
+      "title": "Distributed Systems",
+      "credits": 3,
+      "credits_earned": 3,
+      "grade": "A-",
+      "term": "2025 Spring"
+    },
+    {
+      "code": "CSCI 5020",
+      "title": "Algorithms II",
+      "credits": 3,
+      "credits_earned": 3,
+      "grade": "B-",
+      "term": "2025 Fall"
+    },
+    {
+      "code": "CSCI 5410",
+      "title": "Data Mining",
+      "credits": 3,
+      "credits_earned": 3,
+      "grade": "B",
+      "term": "2025 Fall"
+    },
+    {
+      "code": "CSCI 7430",
+      "title": "Master\u0027s Thesis - Comp Sci",
+      "credits": 3,
+      "credits_earned": 0,
+      "grade": "PR",
+      "term": "2025 Fall"
+    },
+    {
+      "code": "CSCI 7430",
+      "title": "Master\u0027s Thesis - Comp Sci",
+      "credits": 3,
+      "credits_earned": 0,
+      "grade": null,
+      "term": "2026 Spring"
+    }
+  ]
+}
