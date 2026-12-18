@@ -1,0 +1,9 @@
+[project]
+name = "transfer-agent"
+version = "1.0.0"
+description = "BU Transfer Credit Evaluation (Python port)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

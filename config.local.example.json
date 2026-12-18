@@ -1,0 +1,8 @@
+{
+  "Database": { "ConnectionString": "postgresql://postgres.<project-ref>:<password>@aws-0-<region>.pooler.supabase.com:5432/postgres?sslmode=require" },
+  "Mail": { "AppPassword": "<gmail app password for the intake mailbox>" },
+  "Anthropic": { "ApiKey": "<Anthropic API key>" },
+  "Decision": { "HmacKey": "<random 32+ characters, signs evaluator decision tokens>" },
+  "Worker": { "RunMailLoop": true },
+  "Web": { "Enabled": false, "Url": "http://0.0.0.0:8080" }
+}

@@ -1,0 +1,242 @@
+{
+ "receipt#0": {
+  "subject": "[Val & 'q' <b> \u00e9] Transfer credit evaluation",
+  "text_sha256": "efcc61be5ba0b37291dd9423e99deff2b2d3708d94aac1e5543ec300bff03d47",
+  "html_sha256": "46ea843657b9097bba91197fe3ff0d7b147e805767c6a86fc46991d61f41e860"
+ },
+ "receipt#1": {
+  "subject": "[] Transfer credit evaluation",
+  "text_sha256": "2bc0893c406a19b8459a37ef8eb9bb7c423b2401ddfa3aaaf32f748e1623f36f",
+  "html_sha256": "b49706ab8e75a14d295f0335ae5b16ea77c15f2c0676f448ca5d4f40dbf13bb6"
+ },
+ "receipt#2": {
+  "subject": "[] Transfer credit evaluation",
+  "text_sha256": "cb0cb81d0c39523c3036a556817484ed92bae4734145f6e056ab454d6e7ca3e3",
+  "html_sha256": "59546873d74d82a5d266d6175ec6ce8e2485b63654e1fa94e6c8895f309a9ebc"
+ },
+ "document_issues#0": {
+  "subject": "Val & 'q' <b> \u00e9",
+  "text_sha256": "a7172ca063f5128f0b522646053eb932a86250fa281642880c55c0a421f91026",
+  "html_sha256": "ea8297227c7f66ac5b694c6da3eb5c10c424edcdd71c9469f2b21237d1d02060"
+ },
+ "document_issues#1": {
+  "subject": "",
+  "text_sha256": "5cde3deb7b30a6a797d99ad4a315d5bed0a028f34eb3a690ea1b8fab5c25168a",
+  "html_sha256": "4a630b33a13fb5ee60f72638f714f15b3d8e60a93f60c7c85158052a3a418acc"
+ },
+ "document_issues#2": {
+  "subject": "",
+  "text_sha256": "e46fa2516dedf3f75e7ea906ba6a468ae1343ebbe93ead12d1694f4da3e6b746",
+  "html_sha256": "c1016b2e2112ebbdca730ce43cee6c0e53fbf9c3d45b32fd777094623f10dc2f"
+ },
+ "syllabus_request#0": {
+  "subject": "Val & 'q' <b> \u00e9",
+  "text_sha256": "58ae772827305a32c5f00917f32034f482068007489514ce709c85bd87aba958",
+  "html_sha256": "2d48ed3e5502c974a45360b6fb7da813c43e83bd861529b8bba19144e9224167"
+ },
+ "syllabus_request#1": {
+  "subject": "",
+  "text_sha256": "2efbd999a68b77d4de7d5289db6b7086504b7e5fdcab3b8b6a14fdec79f30d2b",
+  "html_sha256": "3ddaada6f833a0ad99a3bdc55c73a7f310b17ff2a5f02f856cb94ed6b1e61aab"
+ },
+ "syllabus_request#2": {
+  "subject": "",
+  "text_sha256": "65610da6aac744972cb7793bc2757313aa20b5bb89d50c2b4430da2d701f734d",
+  "html_sha256": "2c986abc2a8982f059559b469c0dd0bc3ec4ea4c9b94b94fd44650d3cbf797c3"
+ },
+ "syllabus_received#0": {
+  "subject": "Val & 'q' <b> \u00e9",
+  "text_sha256": "8301d0c43183b0a708a5a6c6d4253cbb2a94b545ba73509c03048b412e6b5dc2",
+  "html_sha256": "03cd0f969e4a987784fa46e2986fd4ad8393ad29586b6f7a648da2b1f6082457"
+ },
+ "syllabus_received#1": {
+  "subject": "",
+  "text_sha256": "e6e2906acb449b812f106c747018055fcf8dc2392df78febd818d6358c85ddab",
+  "html_sha256": "3e5b13cfa642e010d14393359591a5eb2e05f3a821385ef02c6a0d6e16727181"
+ },
+ "syllabus_received#2": {
+  "subject": "",
+  "text_sha256": "117a9dd6d482ea7ee50e5eb1f4813adce910908daf15a681e1530a3c98d5ef0a",
+  "html_sha256": "a3ccc03f6e176815d308af8e4325457045daf82fa47fb2078979cad2330bd5c0"
+ },
+ "syllabus_reminder#0": {
+  "subject": "Val & 'q' <b> \u00e9",
+  "text_sha256": "da233a04a034ffe51e117400c8d8a252e9033b1f36b27ccd6aaec2bbfce976c7",
+  "html_sha256": "0bc78667359227c0d1a53f1aa3226f50598132ca03dcfe3cfd6cc564d8a28b96"
+ },
+ "syllabus_reminder#1": {
+  "subject": "",
+  "text_sha256": "9b3fbfc55dcdc96ba9947c02bcacd23609ed8bbedef92df9464ae25334fd464c",
+  "html_sha256": "e3ddcf1140d9626154a37866db16fdebec325735998279105917bdfa2ae08537"
+ },
+ "syllabus_reminder#2": {
+  "subject": "",
+  "text_sha256": "f148e5276a4ab2870c532d0b7021d8265d91abefd00a58a0b69d1d82aea5e486",
+  "html_sha256": "3c58fb89a5da705c764f92a96225ffb4304a986057bd36e3f25ba31328117bac"
+ },
+ "evaluator_packet#0": {
+  "subject": "[Val & 'q' <b> \u00e9][Val & 'q' <b> \u00e9] Decision needed: Val & 'q' <b> \u00e9, Val & 'q' <b> \u00e9 (2 courses)",
+  "text_sha256": "3c923481a2c1f50d2997b2a5fd92de7363e59efc3fe0c8311881ba07cedba619",
+  "html_sha256": "37a95824e9de55b67325f8282d2016189cb2a99f6ca1b6feb687e1037aade7fd"
+ },
+ "evaluator_packet#1": {
+  "subject": "[][] Decision needed: ,  (0 courses)",
+  "text_sha256": "b9e10effebc973caa1463e24ee1bd05835366e173a884e59e9b9df2ef367435f",
+  "html_sha256": "280c4432411b80942cf0ea4c5cebb4d42ffec2d1210de9b8ec86eca0d1233af5"
+ },
+ "evaluator_packet#2": {
+  "subject": "[][] Decision needed: ,  (1 course)",
+  "text_sha256": "7074ae634f91117297aa99c54b3f2bd95545759b98c26d9effd3241488798dbc",
+  "html_sha256": "1287d3e6e49d74c21ae3df2ce9299252aa7b1aa9c2cdf32a882a70a9f714b261"
+ },
+ "decision_confirm#0": {
+  "subject": "Val & 'q' <b> \u00e9",
+  "text_sha256": "37c9efa2c024eb28bcb60b007a7f5e84070d8c0bee535a38dcb9435820788a63",
+  "html_sha256": "8b7747677668b3c25feb7f9e596221f92a73b4c3c7f473376d56f4a337b3888a"
+ },
+ "decision_confirm#1": {
+  "subject": "",
+  "text_sha256": "c0c09c90f21cf10fb81076001765edff36f459a54da5c6abca98ee4f524e6486",
+  "html_sha256": "0328430ed707436317d8e87819f0db6114a1b56802aad6a252716beaf641eb6e"
+ },
+ "decision_confirm#2": {
+  "subject": "",
+  "text_sha256": "2bc42ed1d99772b8859990342d97dfed019be5d02d73f24ed2538cc8f077c6ec",
+  "html_sha256": "7b727dfa3f2812d266223ecb869966ee566078c696befa58bb22902afe759bb9"
+ },
+ "student_question#0": {
+  "subject": "Val & 'q' <b> \u00e9",
+  "text_sha256": "bde339279fd2e8c56d2e120a35e9555a5441b65e2338767df672abb1e4659ffe",
+  "html_sha256": "ef3123eb2a85a4f1a1b61c085fac5d0dd218bde1f59abc462751b1c708ab74cc"
+ },
+ "student_question#1": {
+  "subject": "",
+  "text_sha256": "ad88a7c81cfc5c04ce0218ace6be887dc82b201f0da63e06361222e177ad1d13",
+  "html_sha256": "f1b36230dc2551811e2cd8cbeef7cb063debef735a786066251366d9cb4f5400"
+ },
+ "student_question#2": {
+  "subject": "",
+  "text_sha256": "c61b21ca28cd8cbefea9d75a2cfe6f1a2f2c549c143ea1977e381d13b6a88ab1",
+  "html_sha256": "b5f00de6ed5505ce8d966288b891f927e64bd0ecc520e778d71668dda461394e"
+ },
+ "decision_notice#0": {
+  "subject": "Val & 'q' <b> \u00e9",
+  "text_sha256": "1b2a470af94aab2fcd1006402ce71131868f62f983285af819074f86e7182c57",
+  "html_sha256": "9159619f0aad72061e116bb5ffb25fdfc49c0494f71c596a1f7ace9cf0a034a3"
+ },
+ "decision_notice#1": {
+  "subject": "",
+  "text_sha256": "aff4ac6af26e15b7108a044f41229f534c7c9ed850f2ce647861adab8c998c03",
+  "html_sha256": "3e942524f392752283a8f8765b18a403fe0589953e654bd0590dcadb2472e265"
+ },
+ "decision_notice#2": {
+  "subject": "",
+  "text_sha256": "aff4ac6af26e15b7108a044f41229f534c7c9ed850f2ce647861adab8c998c03",
+  "html_sha256": "3e942524f392752283a8f8765b18a403fe0589953e654bd0590dcadb2472e265"
+ },
+ "info_received#0": {
+  "subject": "Val & 'q' <b> \u00e9",
+  "text_sha256": "f4e14c9dc2dc8bba622a25467681eee37f4bb8cb671e43384a82e59975a4c834",
+  "html_sha256": "2517ef3903dcd2c2553eb1e59d753065ac33c06603da05d009b2141a3b35ba52"
+ },
+ "info_received#1": {
+  "subject": "",
+  "text_sha256": "b26e562322eec74b6743f48d56147a8a7462b99d6892569cdcae5a80f4d959be",
+  "html_sha256": "1c8ee87c54e7222d5966abd0c499be05e9b5d8f1b55102394986338f1cf8e1e1"
+ },
+ "info_received#2": {
+  "subject": "",
+  "text_sha256": "277b8f350d7478a28f159eaf91eeab5c763ab568d01bee999084769c65e6ba33",
+  "html_sha256": "2c152c2e4cc19c9f62efa9793a7ab177c33e4ae8aea73645f8a25a9641ac8d69"
+ },
+ "status_update#0": {
+  "subject": "Val & 'q' <b> \u00e9",
+  "text_sha256": "99a79bd0a41e68a6957e273c69d1fb6500f20428db6507d3da9824fa6d9ede37",
+  "html_sha256": "63297afdcc45ab04411d27f950b35d6a74ae5a0a4ccbf26258420a42670ad1ec"
+ },
+ "status_update#1": {
+  "subject": "",
+  "text_sha256": "b9eb45828c6a44c2084c339f152ca45fd589f529fc109699bbd5690914ef0018",
+  "html_sha256": "b36a812c3ec942a921157457dd9dff8c824026948b311ee8c6364f45e8d176be"
+ },
+ "status_update#2": {
+  "subject": "",
+  "text_sha256": "eb9414ed4d812ecd7cb19dd40a90f541bd76b7cf6e181f56f3e1331901297454",
+  "html_sha256": "96799a671c76c894b20d2d711c0a1739308d80e8fbf891818e36b01e570ecd48"
+ },
+ "posting_list#0": {
+  "subject": "Posting-ready transfer credit: 60 courses for 2 cases",
+  "text_sha256": "54ad520bd4a6e6a318af2983ca6b2d25fb3696028b6335b5aa957c4519c964c4",
+  "html_sha256": "a9ce48c6ab781a45a4d6c8fe545266b86e17faa98382399cc04cbf67a3b6f068"
+ },
+ "posting_list#1": {
+  "subject": "Posting-ready transfer credit: 0 courses for 0 cases",
+  "text_sha256": "1ef2e53baecdb3c6ca2ebe1cebfb734652eb2794352c1c98adc29bb1c8fe03d4",
+  "html_sha256": "e9c3e1082f5ff07e06fa77dc9c34252094f9ad9397296d959ea32157169ede36"
+ },
+ "posting_list#2": {
+  "subject": "Posting-ready transfer credit: 40 courses for 1 case",
+  "text_sha256": "8ee33de3797459babaf9eef7481f1e38bd7f923d93267f2fe218fb46678ec3f2",
+  "html_sha256": "4986b3c81f0049e24e62c44cdc91f8b3df8d75f9fc6596642af72c2726acc06d"
+ },
+ "case_closed#0": {
+  "subject": "Val & 'q' <b> \u00e9",
+  "text_sha256": "d3180827afe8a4b73da90f391964ea47c3f11ae82d2dd8b45ddc447f3869aaa7",
+  "html_sha256": "0e5794f0c228dcdfa36767453cd35abe2e35b0ed73c3bc15296939bc6e889fba"
+ },
+ "case_closed#1": {
+  "subject": "",
+  "text_sha256": "ce771d2768e0af72cd1e473547131e666aa3507cb88ec31cbe0d2dd832f45010",
+  "html_sha256": "71c7c42d34a4a5e1e88d717e84bd690456b9a951acc8fda0fb79b42582b63241"
+ },
+ "case_closed#2": {
+  "subject": "",
+  "text_sha256": "0a25a62631040d54a8ee09bb248824c2fd11c0b72008c58f6c63161bdf2c7e31",
+  "html_sha256": "197e2e6fc42aecff64dd268f6f60536b7df2cfc9ec0c1f6ffe1a6ac9a5fa0dd8"
+ },
+ "staff_alert#0": {
+  "subject": "[Val & 'q' <b> \u00e9] Needs a person: Val & 'q' <b> \u00e9",
+  "text_sha256": "31b668e8e4328b79b1e06f3b84d16a03ba45fcface2f111e3c593311ac466c4f",
+  "html_sha256": "b4e5bc84789226c367956b8347bbe0911e5d6be5811921a7535f5b25e5a50a85"
+ },
+ "staff_alert#1": {
+  "subject": "[] Needs a person:",
+  "text_sha256": "31d09469eb714ea15f061a6499a39924dcbb7dadf383163b32a36970f853df64",
+  "html_sha256": "bfa76d142ea04eead1a5fdaeda2f35b12c346b0ede64540ceead9c477b9d61a5"
+ },
+ "staff_alert#2": {
+  "subject": "[] Needs a person:",
+  "text_sha256": "900742ed318998606fb0d818733962501f111d9f114ab56765081029fd4ab66c",
+  "html_sha256": "7a59a98d9f33a513f585b633fe2dd8ce1e6fa28789427b2dd91115c1ef431dd8"
+ },
+ "evaluator_reminder#0": {
+  "subject": "Reminder: [Val & 'q' <b> \u00e9][Val & 'q' <b> \u00e9] Decision still needed: Val & 'q' <b> \u00e9, Val & 'q' <b> \u00e9 (2 courses)",
+  "text_sha256": "c25a4d81934abcd1f18dd6e8a28f5d0a846cded8fb9ad2fa821322c47bff81ff",
+  "html_sha256": "c61d71324b08e623cf330f684c65341ed32c576597f21f75869ef7639c106438"
+ },
+ "evaluator_reminder#1": {
+  "subject": "Reminder: [][] Decision still needed: ,  (0 courses)",
+  "text_sha256": "01b1bb3941b27af2fb9b9d907cad8b679339d7c87c672a1936688c890d041a79",
+  "html_sha256": "8d9959e6741700ba18b841c4ce6331141dd5449673d40325dd474631f5d74f63"
+ },
+ "evaluator_reminder#2": {
+  "subject": "Reminder: [][] Decision still needed: ,  (1 course)",
+  "text_sha256": "d10107dd55057008432a920249564f058bc3f6417cfccd7b0f8fedd8928ea2e6",
+  "html_sha256": "4dfe286f1d9d8a5376d889438657c6998766ee7aeebcc600ba70f59de7d098e7"
+ },
+ "login_code#0": {
+  "subject": "Your sign-in code for Boston University Credit Transfer",
+  "text_sha256": "5230243fc6b7018d4418c6961c6cb928c46064579622a164466bb1d6a825aff1",
+  "html_sha256": "57ea8cfbce994d62452a7228490e5af8143f7397ac93fdb91a0f5f4f79ca3fcc"
+ },
+ "login_code#1": {
+  "subject": "Your sign-in code for Boston University Credit Transfer",
+  "text_sha256": "9ea7761029d4b495a83bc66b4dc7440fe1a78d1171ab50768f217be81652ad3b",
+  "html_sha256": "f315b7deb93822034798f703319163a70f65d0359796b48038c6171a629ed678"
+ },
+ "login_code#2": {
+  "subject": "Your sign-in code for Boston University Credit Transfer",
+  "text_sha256": "9ea7761029d4b495a83bc66b4dc7440fe1a78d1171ab50768f217be81652ad3b",
+  "html_sha256": "f315b7deb93822034798f703319163a70f65d0359796b48038c6171a629ed678"
+ }
+}

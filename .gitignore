@@ -7,3 +7,9 @@ secrets.json
 storage/
 # real documents for local testing: never committed (README.txt is kept out too, it only explains the folder)
 data/private/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+config.local.json
+storage/
