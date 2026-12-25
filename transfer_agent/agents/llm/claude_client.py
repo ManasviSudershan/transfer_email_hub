@@ -116,4 +116,7 @@ def create_client(options: ClaudeOptions) -> ClaudeClient:
     if options.backend == "cli":
         from transfer_agent.agents.llm.claude_cli_client import ClaudeCliClient
         return ClaudeCliClient(options)
+    if options.backend == "sambanova":
+        from transfer_agent.agents.llm.sambanova_client import SambaNovaClient
+        return SambaNovaClient(options)
     return AnthropicClaudeClient(options)

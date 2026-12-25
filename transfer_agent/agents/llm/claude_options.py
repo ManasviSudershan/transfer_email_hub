@@ -10,7 +10,7 @@ from typing import Any
 @dataclass(slots=True)
 class ClaudeOptions:
     api_key: str = ""
-    backend: str = "api"                   # "api" = Anthropic API (needs ApiKey + credit); "cli" = local Claude Code CLI (subscription login)
+    backend: str = "api"                   # "api" = Anthropic API (needs ApiKey + credit); "cli" = local Claude Code CLI (subscription login); "sambanova" = SambaNova API (ApiKey = SambaNova key, Model e.g. gpt-oss-120b)
     cli_path: str = ""                    # claude executable for backend "cli" (empty = PATH, then the VS Code extension)
     model: str = "claude-haiku-5-5"
     max_tokens: int = 8192                 # output cap for the transcript parser (large transcripts); others use less

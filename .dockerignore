@@ -1,0 +1,8 @@
+.git
+.venv
+__pycache__
+*.pyc
+config.local.json
+storage
+tests
+docs

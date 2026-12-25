@@ -1,0 +1,33 @@
+# Render blueprint: one Web Service runs the mail loop (worker) and the web portal together, in Docker (Python + Claude Code CLI).
+# Secrets are marked sync:false, so Render asks for them in the dashboard and they are never stored in git.
+services:
+  - type: web
+    name: transfer-email-hub
+    runtime: docker
+    plan: free               # sleeps after 15 min without HTTP traffic: ping /health every ~10 min (e.g. UptimeRobot, free) to keep the mail loop alive
+    region: singapore        # pick the region closest to your Supabase project
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      # Render injects PORT; the app binds 0.0.0.0:$PORT when it is set.
+      - key: Web__Enabled
+        value: "true"
+      - key: Worker__RunMailLoop
+        value: "true"
+      # LLM: the Claude Code CLI, logged in with a token from `claude setup-token` (uses your Claude subscription, no API credit).
+      # To use the Anthropic API instead: Anthropic__Backend=api and set Anthropic__ApiKey.
+      - key: Anthropic__Backend
+        value: cli
+      - key: Anthropic__Model
+        value: claude-haiku-5-5
+      - key: CLAUDE_CODE_OAUTH_TOKEN
+        sync: false
+      - key: Mail__User
+        value: bu.transfer.intake@gmail.com
+      - key: Database__ConnectionString
+        sync: false
+      - key: Mail__AppPassword
+        sync: false
+      - key: Decision__HmacKey
+        sync: false          # use the SAME key as local, or packets already sent become invalid
+    # Free plan has no persistent disk: ./storage is wiped on every restart/deploy. Fine for a demo (data lives in Supabase).
